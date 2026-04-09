@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#MarksInputs{
+    width: 400px;
+    height: 200px;
+    border: 1px solid lightsalmon;
+    border-radius: 10px;
+    padding: 100px;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 200px;
+    margin-left: 800px;
+    background-color: lightyellow;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    width: 150px;
+    height: 30px;
+}

@@ -1,0 +1,29 @@
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 300px;
+        }
+        input{
+            padding: 10px;
+            width: 200px;
+            margin-right: 10px;
+        }
+        button{
+            padding: 10px 20px;
+            border-radius: 10px;
+            background-color: orange;
+            color: black;
+        }
+        #result{
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        #Hello{
+            border: 2px solid black;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 20px;
+            background-color: rgb(145, 236, 254);
+        }
